@@ -1,0 +1,7 @@
+pandas
+duckdb
+jinja2
+xlsxwriter
+openpyxl
+matplotlib
+seaborn
